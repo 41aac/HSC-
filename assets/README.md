@@ -1,0 +1,1 @@
+Placez vos images dans ce dossier (logo.png, projets/projet1.jpg, etc.)
